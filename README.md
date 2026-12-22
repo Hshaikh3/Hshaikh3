@@ -4,7 +4,7 @@ IT Student, IT Help Desk specialist and a Cybersecurity Enthusiast
 </h1>
 
 <h2>👨‍💻 Cybersecurity & IT Projects:</h2>
-
+- <b>- IT/IS GRC Analyst Intern
 - <b>- [IT Help Desk at House Call MDs](https://github.com/Hshaikh3/House-call-MDs-)
 - <b>- IT Operations and Infrastructure Intern at Hensel Phelps
 - <b>- Sales Representative at Waterford Jewelers
